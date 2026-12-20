@@ -16,9 +16,13 @@ original wins.
 - If a Zapier call says the task limit is reached, stop and say so in one line.
 
 ## 1. Setup (once per run)
-1. ToolSearch "select:mcp__claude-code-remote__add_repo" then call add_repo
+1. Repo: if /home/claude/queenmotherhood-images already exists as a git clone (it usually does —
+   the repo is pre-attached to cloud sessions), skip this step: just run `git -C
+   /home/claude/queenmotherhood-images pull -q origin main` and carry on. Only if it is missing:
+   ToolSearch "select:mcp__claude-code-remote__add_repo", call add_repo
    {owner:"kajahhill", repo:"queenmotherhood-images", access:"push"} and clone exactly as its
-   result says, to /home/claude/queenmotherhood-images (depth 1).
+   result says, to /home/claude/queenmotherhood-images (depth 1). A missing add_repo tool is NOT
+   a reason to stop when the repo is already there.
 2. `bash /home/claude/queenmotherhood-images/render/setup.sh` (prints "qm renderer ready").
 3. ToolSearch "zapier" (max_results 30) to load the Zapier tools.
 
