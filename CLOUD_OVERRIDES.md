@@ -7,6 +7,13 @@ done: Chrome/browser steps are replaced by the cloud equivalents below. If somet
 conflicts with the original about *how*, this file wins; about *what* (content, rules), the
 original wins.
 
+## PINS: NEW STYLE (Kajah approved Dec 22, 2026) - overrides the originals AND section 3 below
+Every 1000x1500 Pinterest pin, including the pin image placed inside a blog post, is made with PIN_STYLE.md
+(Canva pictures and layouts). Wherever an original task says to draw a pin with qmDraw or a canvas, follow
+PIN_STYLE.md instead and ignore its pin design and style rotation. Everything else in the original (topic, links,
+boards, honesty, safety, duplicate checks) still applies. If a pin can't be made, still publish the post, leave the
+in-post pin block out, and say so in the report. Never use an old-style pin.
+
 ## 0. Never use the browser
 - Do not load or use any browser tools (claude-in-chrome, Claude_Browser, remote-browser) or
   computer-use tools. Ignore every "open a tab / close your tab / screenshot / overlay" step.
