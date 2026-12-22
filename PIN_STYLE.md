@@ -3,7 +3,7 @@
 Every Pinterest pin from EVERY task (daily pins, daily blog, Mama's Mind, community, backup) is made
 with this recipe. It REPLACES every older pin design: never make a pin with qmDraw / qm_draw.js,
 never use the old styles (night, ivory, split, arch, bold, blush, photo), and never fall back to them.
-(The 1200x630 blog FEATURED image is not a pin and still uses qm_draw.js.)
+The wide 1200x630 image at the top of a blog post (featured image) matches: see section 7.
 
 ## 1. Tools
 ToolSearch "select:mcp__Canva__generate-image,mcp__Canva__get-generate-image-job,mcp__Canva__copy-design,mcp__Canva__read-design,mcp__Canva__edit-design-v2,mcp__Canva__export-design,mcp__Canva__upload-asset-from-url"
@@ -40,6 +40,7 @@ Master design DAHefo1H5Hs ("QM PIN MASTER", never edit or delete it). Pages:
 4. Cream headline panel on top, picture below, plum button
 5. Headline on top, picture, card with 4 numbered tips
 6. Book photo on top, blush panel with headline and button (book pins only)
+(Pages 7 and 8 are the wide blog images, not pins: see section 7.)
 Never use the same layout as the previous pin in pins/log.csv, nor twice on one day. You may also change
 the band/panel color within the brand (plum #4A1F4F, cream #FBF4E6, blush #F3DED8, sage #DDE6D8,
 peach #F6C79E, gold #C9A24B) so pins don't all look alike. Keep dark text on light and light on dark.
@@ -71,3 +72,16 @@ peach #F6C79E, gold #C9A24B) so pins don't all look alike. Keep dark text on lig
 After each pin add a line to pins/log.csv (date,slot,pin_id,url,layout,media_id,title) and update last_used in
 library.json. Then `git pull --rebase origin main`, commit as "Queen Motherhood"
 <queenhillbooks@gmail.com>, push. slot = blog | mamas-mind | older | freebie | planner | book | community.
+
+## 7. Wide blog image (1200x630 featured image)
+Kajah approved Dec 22, 2026: it matches the pin and replaces the old text-only design. Never use qm_draw.js for it.
+- Use the SAME picture as that post's pin (no extra Canva AI picture).
+- Master pages: 7 = cream text panel left, picture right. 8 = picture left, plum text panel right. Alternate
+  with the previous post.
+- Build as in section 4 with that page. The picture is 600 wide x 900 tall; move its "top" (0 to -270) so the
+  face and hands show and nothing important is cut off.
+- Text: small line, big topic word(s), small line, queenmotherhood.com. Same truth rules as section 5. Shrink the big
+  line if it is longer than about 9 characters, or break it into two lines and re-space the rest.
+- Export {type:"jpg", quality:92, width:1200, height:630}. Upload to WordPress as SLUG-featured.jpg with real alt text,
+  and set it as the post's featured_media.
+- If it can't be made, still publish the post without a featured image and say so in the report, so it can be added.

@@ -27,6 +27,11 @@ days. READ the post before writing the pin. Board: Pregnancy Tips 25909785350160
 Prep 259097853501601319, Postpartum Recovery 259097853501601320, Newborn Essentials 259097853501601321,
 Pregnancy & Postpartum Meals 259097853501601323.
 
+When the older post's pin is done, also refresh that post's wide top image with PIN_STYLE.md section 7, using the same
+picture: upload it, then POST {"featured_media": NEW_ID} to /wp/v2/posts/ID. Change NOTHING else in the post (not
+the text, title, date, slug or links). Skip this if its featured image file already ends in "-featured.jpg" and was made
+on or after 2026-12-22. Leave the old image file in the Media Library.
+
 ## 3. Slot B, every day: FREEBIE (slot "freebie"), usually layout 3
 D%3==0 Hospital Bag Checklist -> /free-hospital-bag-checklist/ , board 259097853501601319. Items you may show:
   Gown or Robe, Nursing Bras (2-3), Non-Slip Socks, Slippers, Phone Charger, Lip Balm, Toiletries, Hair Ties,
@@ -53,8 +58,8 @@ gift for pregnant friend. Only ones that match the pin.
 WordPress filenames: qm-pin-TODAY-older.jpg, -planner.jpg, -book.jpg, -freebie.jpg.
 
 ## 6. Report
-ONE SendUserMessage: each pin's headline, where it links, layout, new or reused picture; how many posts still
-need a new-style pin; "nothing needed from you", or what failed in one line.
+ONE SendUserMessage: each pin's headline, where it links, layout, new or reused picture; whether the post's top
+image was refreshed; how many posts still need the new style; "nothing needed from you", or what failed in one line.
 On MONDAYS also add numbers for the last 7 full days from
 https://api.pinterest.com/v5/user_account/analytics (start_date, end_date): impressions, pin clicks, outbound clicks, saves; and
 the best new-style pin by outbound clicks (GET /v5/pins with pin_metrics=true). State them plainly.

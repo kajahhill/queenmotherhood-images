@@ -13,6 +13,7 @@ Every 1000x1500 Pinterest pin, including the pin image placed inside a blog post
 PIN_STYLE.md instead and ignore its pin design and style rotation. Everything else in the original (topic, links,
 boards, honesty, safety, duplicate checks) still applies. If a pin can't be made, still publish the post, leave the
 in-post pin block out, and say so in the report. Never use an old-style pin.
+The 1200x630 featured image also uses the new style now: PIN_STYLE.md section 7, not qm_draw.js.
 
 ## 0. Never use the browser
 - Do not load or use any browser tools (claude-in-chrome, Claude_Browser, remote-browser) or
