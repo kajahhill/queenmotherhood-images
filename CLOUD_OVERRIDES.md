@@ -96,3 +96,9 @@ Base = https://www.queenmotherhood.com/wp-json
 - WebSearch / WebFetch for research are fine (WebFetch can't open queenmotherhood.com — use §2).
 - Keep the original's duplicate checks, markers, rotation, rules and final report (ONE SendUserMessage).
   In the report, never mention "cloud", Zapier or GitHub unless something failed.
+
+## Pinterest reads: one call to avoid
+Never call https://api.pinterest.com/v5/search/partner/pins through Zapier: our account has no access to it, and right after it
+was tried on Dec 22, 2026 the whole Pinterest connection dropped. Safe reads: /v5/pins, /v5/boards, /v5/user_account,
+/v5/user_account/analytics, /v5/trends/keywords/US/top/growing (querystring interests=parenting, limit=50).
+If Zapier says the Pinterest connection is stale, stop pinning, finish everything else, and tell Kajah it needs reconnecting.

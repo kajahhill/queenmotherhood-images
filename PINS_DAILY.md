@@ -12,7 +12,7 @@ pins (CLOUD_OVERRIDES.md section 4) in case a pin went out but was not logged. B
 - Mon, Fri, Sat: OLDER BLOG POST (slot "older").
 - Tue, Thu: nothing. The Mama's Mind post takes this place.
 - Wed: PLANNER (slot "planner") -> https://www.queenmotherhood.com/collection/ , board 259097853501601322.
-  Layout 4 or 2 with a mom planning. True features only: week-by-week tracking, gentle checklists, hospital
+  Any "photo" template with a mom planning. True features only: week-by-week tracking, gentle checklists, hospital
   bag checklist, birth plan, appointment notes, syncs on phone and laptop, four editions, from $27.
   Never call the planner or its printables free. Never show a made-up planner page; the only product
   images allowed are the blurred previews in assets/qm-planner-printable-*.jpg.
@@ -32,7 +32,7 @@ picture: upload it, then POST {"featured_media": NEW_ID} to /wp/v2/posts/ID. Cha
 the text, title, date, slug or links). Skip this if its featured image file already ends in "-featured.jpg" and was made
 on or after 2026-12-22. Leave the old image file in the Media Library.
 
-## 3. Slot B, every day: FREEBIE (slot "freebie"), usually layout 3
+## 3. Slot B, every day: FREEBIE (slot "freebie"), usually a "list" template (3, 13, 14 or a newer one)
 D%3==0 Hospital Bag Checklist -> /free-hospital-bag-checklist/ , board 259097853501601319. Items you may show:
   Gown or Robe, Nursing Bras (2-3), Non-Slip Socks, Slippers, Phone Charger, Lip Balm, Toiletries, Hair Ties,
   Going Home Outfit, Nursing Pads | Swaddle Blanket, Hat, Mittens, Socks, Soft Baby Blanket, Sensitive Wipes |
@@ -47,6 +47,7 @@ Links start with https://www.queenmotherhood.com. Say FREE and printable. Show a
 picture and angle each time. Never offer any other freebie.
 
 ## 4. Search words
+First read research/pinterest-winners.md (weekly: rising Pinterest searches, most-saved pins, what to copy as an idea).
 Use https://raw.githubusercontent.com/kajahhill/queenmotherhood-images/main/research/vidiq-latest.md (or research/vidiq-latest.md
 here) if dated within 7 days, plus these real Pinterest searches: hospital bag checklist for mom / printable / first time mom,
 hospital bag must haves, pregnancy tips first trimester / third trimester, pregnancy must haves, postpartum recovery,

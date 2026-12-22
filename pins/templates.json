@@ -1,0 +1,160 @@
+{
+ "folder_id": "FAHef2cSn8c",
+ "note": "Every pin template. status: active | retired. Add new ones at the end with the next number. Never renumber.",
+ "templates": [
+  {
+   "id": "1",
+   "design_id": "DAHefo1H5Hs",
+   "page": 1,
+   "name": "photo + plum band",
+   "family": "photo",
+   "good_for": "one symptom or topic in 1-2 big words",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": "2026-12-22"
+  },
+  {
+   "id": "2",
+   "design_id": "DAHefo1H5Hs",
+   "page": 2,
+   "name": "full picture, cream card",
+   "family": "photo",
+   "good_for": "night, feelings, single-topic posts",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": "2026-12-22"
+  },
+  {
+   "id": "3",
+   "design_id": "DAHefo1H5Hs",
+   "page": 3,
+   "name": "free printable, two short lists",
+   "family": "list",
+   "good_for": "freebies",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": "2026-12-22"
+  },
+  {
+   "id": "4",
+   "design_id": "DAHefo1H5Hs",
+   "page": 4,
+   "name": "cream headline panel + button",
+   "family": "photo",
+   "good_for": "planner, community",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "5",
+   "design_id": "DAHefo1H5Hs",
+   "page": 5,
+   "name": "picture + 4 numbered tips",
+   "family": "list",
+   "good_for": "tip posts, community",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "6",
+   "design_id": "DAHefo1H5Hs",
+   "page": 6,
+   "name": "book photo + blush panel",
+   "family": "book",
+   "good_for": "book pins only",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "7",
+   "design_id": "DAHefo1H5Hs",
+   "page": 7,
+   "name": "WIDE cream text left",
+   "family": "wide",
+   "good_for": "blog featured image",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "8",
+   "design_id": "DAHefo1H5Hs",
+   "page": 8,
+   "name": "WIDE plum text right",
+   "family": "wide",
+   "good_for": "blog featured image",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "9",
+   "design_id": "DAHefwTXOTQ",
+   "page": 1,
+   "name": "big number badge",
+   "family": "photo",
+   "good_for": "posts with a real count (5 things...)",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "10",
+   "design_id": "DAHefwTXOTQ",
+   "page": 2,
+   "name": "round photo on blush",
+   "family": "photo",
+   "good_for": "self care, planner, postpartum",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "11",
+   "design_id": "DAHefwTXOTQ",
+   "page": 3,
+   "name": "pack this / skip this, two columns",
+   "family": "list",
+   "good_for": "do and skip, need and don't need, myth and truth",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "12",
+   "design_id": "DAHefwTXOTQ",
+   "page": 4,
+   "name": "question bubble over photo",
+   "family": "photo",
+   "good_for": "posts that answer a question moms ask",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "13",
+   "design_id": "DAHefwTXOTQ",
+   "page": 5,
+   "name": "full checklist in 3 boxes",
+   "family": "list",
+   "good_for": "hospital bag, trimester and postpartum checklists, freebies",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  },
+  {
+   "id": "14",
+   "design_id": "DAHefwTXOTQ",
+   "page": 6,
+   "name": "tip sheet, 8 numbered cards",
+   "family": "list",
+   "good_for": "posts with 6-8 short tips, Mama Reset freebie",
+   "status": "active",
+   "added": "2026-12-22",
+   "last_used": ""
+  }
+ ]
+}
