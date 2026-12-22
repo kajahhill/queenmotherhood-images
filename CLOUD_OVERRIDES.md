@@ -99,6 +99,7 @@ Base = https://www.queenmotherhood.com/wp-json
 
 ## Pinterest reads: one call to avoid
 Never call https://api.pinterest.com/v5/search/partner/pins through Zapier: our account has no access to it, and right after it
-was tried on Dec 22, 2026 the whole Pinterest connection dropped. Safe reads: /v5/pins, /v5/boards, /v5/user_account,
+was tried on Dec 22, 2026 the whole Pinterest connection showed as stale for several minutes before coming back. Safe reads: /v5/pins, /v5/boards, /v5/user_account,
 /v5/user_account/analytics, /v5/trends/keywords/US/top/growing (querystring interests=parenting, limit=50).
-If Zapier says the Pinterest connection is stale, stop pinning, finish everything else, and tell Kajah it needs reconnecting.
+If Zapier says the Pinterest connection is stale, wait 10 minutes and try /v5/user_account again, up to 2 times. If it is
+still stale, stop pinning, finish everything else, and tell Kajah it needs reconnecting.
