@@ -5,9 +5,6 @@ with this recipe. It REPLACES every older pin design: never make a pin with qmDr
 never use the old styles (night, ivory, split, arch, bold, blush, photo), and never fall back to them.
 (The 1200x630 blog FEATURED image is not a pin and still uses qm_draw.js.)
 
-Why: about 140 old text-on-color pins got 573 views and 0 clicks to the site. The pins that rank on
-Pinterest show pregnant moms, big headlines, numbers and readable checklists.
-
 ## 1. Tools
 ToolSearch "select:mcp__Canva__generate-image,mcp__Canva__get-generate-image-job,mcp__Canva__copy-design,mcp__Canva__read-design,mcp__Canva__edit-design-v2,mcp__Canva__export-design,mcp__Canva__upload-asset-from-url"
 plus the Zapier tools. The shell cannot open canva.com; never try to download from it.
@@ -60,7 +57,7 @@ peach #F6C79E, gold #C9A24B) so pins don't all look alike. Keep dark text on lig
 6. export-design {type:"jpg", quality:92, width:1000, height:1500} -> a temporary https link.
 7. Zapier WordPress Upload Media: file = that link, filename and alt text as the task says -> source_url.
 8. Zapier Pinterest create pin (CLOUD_OVERRIDES.md section 4) with image url = the WordPress source_url.
-   Do NOT add an AI label or "AI" wording: Kajah decided this on Dec 22, 2026.
+   Send only the fields listed there; add no extra labels or notes.
 
 ## 5. Words
 - On the pin: one promise, readable on a phone. Headline max ~7 words, starting from what moms search.
