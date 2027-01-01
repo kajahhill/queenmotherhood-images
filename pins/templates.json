@@ -177,6 +177,28 @@
       "status": "active",
       "added": "2026-12-25",
       "last_used": "2026-12-31"
+    },
+    {
+      "id": "17",
+      "design_id": "DAHfa_eETQc",
+      "page": 1,
+      "name": "zigzag timeline, 6 dated stops on plum, no photo",
+      "family": "list",
+      "good_for": "week-by-week or stage-by-stage posts, trimester and recovery timelines, what to do when",
+      "status": "active",
+      "added": "2027-01-01",
+      "last_used": ""
+    },
+    {
+      "id": "18",
+      "design_id": "DAHfa_eETQc",
+      "page": 2,
+      "name": "text message chat, 4 questions and answers, no photo",
+      "family": "list",
+      "good_for": "what to say scripts, visitor boundaries, short question-and-answer posts, kind words moms need to hear",
+      "status": "active",
+      "added": "2027-01-01",
+      "last_used": ""
     }
   ]
 }
